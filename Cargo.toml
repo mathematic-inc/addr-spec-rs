@@ -21,7 +21,7 @@ white-spaces = []
 [dependencies]
 unicode-normalization = { version = "0.1.26", default-features = false, optional = true }
 
-email_address = { version = "0.2.9", default-features = false, optional = true }
+email_address = { version = "0.2.10", default-features = false, optional = true }
 
 [dependencies.serde]
 version = "1.0.229"
@@ -30,7 +30,7 @@ features = ["alloc", "derive"]
 optional = true
 
 [dev-dependencies]
-regex = "1.13.1"
+regex = "1.13.2"
 
 [build-dependencies]
 rustc_version = "0.4.1"
