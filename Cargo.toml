@@ -19,12 +19,12 @@ normalization = ["dep:unicode-normalization"]
 white-spaces = []
 
 [dependencies]
-unicode-normalization = { version = "0.1.26", default-features = false, optional = true }
+unicode-normalization = { version = "0.1.13", default-features = false, optional = true }
 
-email_address = { version = "0.2.10", default-features = false, optional = true }
+email_address = { version = "0.2.4", default-features = false, optional = true }
 
 [dependencies.serde]
-version = "1.0.229"
+version = "1.0.96"
 default-features = false
 features = ["alloc", "derive"]
 optional = true
@@ -33,7 +33,7 @@ optional = true
 regex = "1.13.2"
 
 [build-dependencies]
-rustc_version = "0.4.1"
+rustc_version = "0.4.0"
 
 [lints.clippy]
 all = { level = "deny", priority = -1 }
