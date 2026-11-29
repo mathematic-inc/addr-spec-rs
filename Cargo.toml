@@ -33,7 +33,7 @@ optional = true
 regex = "1.13.2"
 
 [build-dependencies]
-rustc_version = "0.4.0"
+rustc_version = ">=0.2.0, <0.5"
 
 [lints.clippy]
 all = { level = "deny", priority = -1 }
