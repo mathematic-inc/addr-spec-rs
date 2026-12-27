@@ -21,7 +21,7 @@ white-spaces = []
 [dependencies]
 unicode-normalization = { version = "0.1.13", default-features = false, optional = true }
 
-email_address = { version = "0.2.4", default-features = false, optional = true }
+email_address = { version = "0.3.1", default-features = false, optional = true }
 
 [dependencies.serde]
 version = "1.0.96"
